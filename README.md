@@ -65,7 +65,7 @@ Mysuru-Marga-Final/
 │   ├── index.css               # Tailwind & theme styles
 │   └── main.jsx                # React entry point & demo seed setup
 ├── .env.example                # Environment variable template
-├── LICENSE                     # MIT License (Rishith S Gowda)
+├── LICENSE                     # MIT License (Mysuru Marga Contributors)
 ├── SECURITY.md                 # Security guidelines
 ├── SUPABASE_RLS_POLICIES.md    # Row-Level Security policy reference
 ├── package.json
@@ -98,3 +98,16 @@ Mysuru-Marga-Final/
    ```bash
    npm run build
    ```
+
+---
+
+## Team / Contributors
+
+Mysuru Marga was built collaboratively by:
+
+- **Rishith S Gowda** — [@rishithsgowda13](https://github.com/rishithsgowda13)
+- **Srinivas P** — [@srinivas2s](https://github.com/srinivas2s)
+- **Riddhi Singh** — [@riddhisingh10](https://github.com/riddhisingh10)
+- **Bharath Kumar A** — [@bharathkumar000](https://github.com/bharathkumar000)
+
+*This repository maintains the consolidated production build of the project.*

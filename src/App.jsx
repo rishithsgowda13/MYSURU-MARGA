@@ -5501,7 +5501,7 @@ export const AboutView = ({ onBack }) => {
                     Discover hidden gems, local artisans, and authentic culinary experiences curated just for you.
                 </p>
                 <div className="mt-8 text-xs text-gray-400 dark:text-gray-600">
-                    © 2026 Mysuru Marga · Rishith S Gowda
+                    © 2026 Mysuru Marga · Team Project
                 </div>
             </div>
         </>
