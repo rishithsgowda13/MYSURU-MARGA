@@ -23,6 +23,4 @@ If you discover a security vulnerability in **Mysuru Marga**, please report it r
 - **HTTP Security Headers:** `vercel.json` configures `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `X-XSS-Protection`, and `Strict-Transport-Security`.
 - **Sanitization & Database Access:** `dompurify` is included for DOM sanitization where HTML is handled, and Supabase Row-Level Security guidance is documented in [`SUPABASE_RLS_POLICIES.md`](./SUPABASE_RLS_POLICIES.md).
 
----
-
 Maintained by **Rishith S Gowda** ([`@rishithsgowda13`](https://github.com/rishithsgowda13)).
