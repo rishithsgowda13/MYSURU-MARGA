@@ -9,7 +9,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Supabase](https://img.shields.io/badge/Supabase-2.88-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
 [![Leaflet](https://img.shields.io/badge/Leaflet-1.9-199900?logo=leaflet&logoColor=white)](https://leafletjs.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](./LICENSE)
 
 </div>
 
@@ -57,7 +57,7 @@ Mysuru-Marga-Final/
 │   ├── index.css               # Tailwind & theme styles
 │   └── main.jsx                # React entry point & demo seed setup
 ├── .env.example                # Environment variable template
-├── LICENSE                     # MIT License (Mysuru Marga Contributors)
+├── LICENSE                     # Proprietary License (All Rights Reserved)
 ├── SECURITY.md                 # Security policy
 ├── SUPABASE_RLS_POLICIES.md    # Row-Level Security policy reference
 ├── package.json
